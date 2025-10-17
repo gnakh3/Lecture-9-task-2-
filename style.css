@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+  background-color: #B8C4A9;
+}
+
+.wrapper {
+  margin-top: 50px;
+  width: 650px;
+  padding: 25px;
+  border-radius: 10px;
+  background-color: #B4DEBD;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+button {
+  padding: 8px 15px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  background-color: #41A67E;
+}
+
+#itemsContainer {
+  margin-top: 15px;
+}
+
+.item {
+  display: flex;
+  flex-direction: column; 
+  padding: 10px 0;
+  border-bottom: 1px dashed #ccc;
+  gap: 5px; 
+}
+
+.item-name {
+  font-weight: 600;
+}
+
+.item-price {
+  font-size: 16px;
+}
+
+.old-price {
+  color: grey;
+  text-decoration: line-through;
+  margin-right: 6px;
+}
+
+.new-price {
+  color: green;
+  font-weight: bold;
+}
+
+.info {
+  padding: 10px;
+  text-align: center;
+  border-radius: 5px;
+  font-weight: 500;
+}
+
+.info.error {
+  background: #fdd;
+  border: 1px solid #d00;
+  color: #900;
+}
+
+.info.success {
+  background: #dfd;
+  border: 1px solid #090;
+  color: #050;
+}
+
+#promoSection {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+#promoCode {
+  flex-grow: 1;
+  padding: 8px 10px;
+}
+
+.summary {
+  margin-top: 15px;
+  text-align: right;
+  font-size: 20px;
+}
+
+#buyBtn {
+  width: 100%;
+  margin-top: 15px;
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+  padding: 10px;
+}
